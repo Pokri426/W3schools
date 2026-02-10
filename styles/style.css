@@ -1,0 +1,510 @@
+*{
+    font-family: sans-serif;
+    box-sizing: border-box
+}
+
+/*Color Variables*/
+
+:root{
+    --w3s-yellow:#FFF4A3;
+    --w3s-yellow-hover: rgb(255,240,128);
+    --w3s-black: #282A35;
+    --w3s-green: #04AA6D;
+    --w3s-green-hover: rgb(5,152,98);
+    --w3s-light-green: #D9EEE1;
+    --w3s-gray: #E7E9EB;
+    --w3s-red:#ffb3bb;
+    --w3s-red-unhover: rgb(255, 192, 199);
+    --w3s-light-pink: #F3ECEA;
+    --w3s-turquoise:#96D4D4;
+}
+
+/*All Repeated Buttons*/
+
+.GreenButton{
+    color: white;
+    background-color: var(--w3s-green);
+    border: 10px solid var(--w3s-green);
+    border-radius: 25px;
+    width: 200px;
+}
+
+.GreenButton:hover{
+        color: white;
+    background-color: var(--w3s-green-hover);
+    border: 10px solid var(--w3s-green-hover);
+    border-radius: 25px;
+    width: 200px;
+    cursor: pointer;
+}
+
+.BlackButton{
+    color: white;
+    background-color: var(--w3s-black);
+    border: 10px solid var(--w3s-black);
+    border-radius: 25px;
+    width: 200px;
+}
+
+.BlackButton:hover{
+    color: white;
+    background-color: black;
+    border: 10px solid black;
+    border-radius: 25px;
+    width: 200px;
+    cursor: pointer;
+}
+
+.RedButton{
+    color: black;
+    background-color: var(--w3s-red-unhover);
+    border: 10px solid var(--w3s-red-unhover);
+    border-radius: 25px;
+    width: 200px;
+}
+
+.RedButton:hover{
+    color: black;
+    background-color: var(--w3s-red);
+    border: 10px solid var(--w3s-red);
+    border-radius: 25px;
+    width: 200px;
+    cursor: pointer;
+}
+
+/*All Example Boxes*/
+
+.Example{
+    border: 3px solid var(--w3s-gray);
+    background-color: var(--w3s-gray);
+    border-radius: 5px;
+    box-shadow: 0 2px 5px 0 rgba(0, 0, 0, 0.16), 0 2px 10px 0 rgba(0, 0, 0, 0.12);
+    width: 400px;
+    min-height: 425px;
+}
+
+.Example h4{
+    padding-left: 5%;
+}
+
+.Example p{
+    border-left: 3px solid #04AA6D;
+    background-color: white;
+    line-height: 25px;
+    width: 90%;
+    position: relative;
+    left: 5%;
+    min-height: 300px;
+}
+
+.Example button{
+    display: flex;
+    justify-content: center;
+    color: white;
+    background-color: var(--w3s-green);
+    border: 10px solid var(--w3s-green);
+    border-radius: 25px;
+    width: 200px;
+    margin-left: 5%;
+}
+
+.Example button:hover{
+    display: flex;
+    justify-content: center;
+    color: white;
+    background-color: var(--w3s-green-hover);
+    border: 10px solid var(--w3s-green-hover);
+    border-radius: 25px;
+    width: 200px;
+    margin-left: 5%;
+    cursor: pointer;
+}
+
+/*Header Bar*/
+
+header{
+    display: flex;
+}
+
+/*Title and search bar*/
+
+#Title-And-Search{
+    color: white;
+    background-color: var(--w3s-black);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+#Title-And-Search h1{
+    font-size: 70px;
+    font-weight: 700;
+}
+
+#Title-And-Search h3{
+    margin-bottom: 50px;
+    color: var(--w3s-yellow);
+}
+
+#Title-And-Search #Main-Search-Bar{
+    flex-direction: row;
+    justify-content: center;
+    background-color: white;
+    border: 0px solid white;
+    border-radius: 25px;
+    margin-bottom: 30px
+}
+
+#Main-Search-Bar input{
+    border-radius: 25px 0px 0px 25px;
+    background-color: white;
+    border: 10px solid white;
+    width: 300px;
+}
+
+#Main-Search-Bar button{
+    color: white;
+    background-color: var(--w3s-green);
+    border-radius: 0px 25px 25px 0px;
+    border: 10px solid var(--w3s-green);
+}
+
+#Main-Search-Bar button:hover{
+    color: white;
+    background-color: var(--w3s-green-hover);
+    border-radius: 0px 200px 200px 0px;
+    border: 10px solid var(--w3s-green-hover);
+    cursor: pointer;
+}
+
+/*HTML Section*/
+
+#HTML{
+    display: flex;
+    justify-content: center;
+    padding-bottom: 100px;
+    background-color: var(--w3s-light-green);
+    padding-top: 100px;
+}
+
+#HTML-Links{
+    display: flex;
+    flex-direction: column;
+    padding-right: 200px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#HTML-Video{
+    color: black;
+    background-color: var(--w3s-yellow);
+    border: 10px solid var(--w3s-yellow);
+    border-radius: 25px;
+    width: 200px;
+
+}
+#HTML-Video:hover{
+    color: black;
+    background-color: var(--w3s-yellow-hover);
+    border: 10px solid var(--w3s-yellow-hover);
+    border-radius: 25px;
+    width: 200px;
+    cursor: pointer;
+}
+
+/*CSS Section*/
+
+#CSS{
+    display: flex;
+    justify-content: center;
+    padding-bottom: 100px;
+    background-color: var(--w3s-yellow);
+    padding-top: 100px;
+}
+
+#CSS-Links{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding-right: 200px;
+}
+
+/*JavaScript Section*/
+
+#JavaScript{
+        display: flex;
+    justify-content: center;
+    padding-bottom: 100px;
+    background-color: var(--w3s-black);
+    padding-top: 100px; 
+}
+
+#JavaScript-Links{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding-right: 200px;
+}
+
+#JavaScript-Links h2, #JavaScript-Links h3{
+    color:white;
+}
+
+#JavaScript-Ref{
+    color: black;
+    background-color: white;
+    border: 10px solid white;
+    border-radius: 25px;
+    width: 200px;;
+}
+
+#JavaScript-Ref:hover{
+   color: black;
+    background-color: rgb(231,233,235);
+    border: 10px solid rgb(231,233,235);
+    border-radius: 25px;
+    width: 200px;
+    cursor: pointer;
+}
+
+/*Python Section*/
+
+#Python{
+            display: flex;
+    justify-content: center;
+    padding-bottom: 100px;
+    background-color: var(--w3s-light-pink);
+    padding-top: 100px; 
+}
+
+#Python-Links{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding-right: 200px;
+}
+
+/*SQL Section*/
+
+#SQL{
+                display: flex;
+    justify-content: center;
+    padding-bottom: 100px;
+    background-color: var(--w3s-turquoise);
+    padding-top: 100px; 
+}
+
+#SQL-Links{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding-right: 200px;
+}
+
+
+/*Language Links*/
+
+
+#Language-Links{
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    align-content: space-evenly;
+    background-color: var(--w3s-black);
+}
+
+#Language-Links>div{
+margin-top: 60px;
+margin-bottom: 60px;
+}
+#Column-2, #Column-1{
+width: 40%;
+}
+#Language-Links > div > div{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 70%;
+    justify-self: center;
+        text-align: center;
+    padding: 24px;
+    box-shadow: 0 2px 5px 0 rgba(0, 0, 0, 0.16), 0 2px 10px 0 rgba(0, 0, 0, 0.12);
+    margin-top: 40px;
+}
+#Language-Links > div > div>p{
+    margin-bottom: 40px;
+}
+
+/*Languages*/
+
+#PHP{
+    background-color: var(--w3s-red);
+    border: 5px solid var(--w3s-red);
+    border-radius: 5px;
+}
+
+#jQuery{
+    background-color: var(--w3s-yellow);
+    border: 5px solid var(--w3s-yellow);
+    border-radius: 5px;
+}
+
+#Java{
+    background-color: var(--w3s-light-pink);
+    border: 5px solid var(--w3s-light-pink);
+    border-radius: 5px;
+}
+
+#C\+\+{
+    background-color: var(--w3s-light-green);
+    border: 5px solid var(--w3s-light-green);
+    border-radius: 5px; 
+}
+
+#W3\.CSS{
+    background-color: var(--w3s-turquoise);
+    border: 5px solid var(--w3s-turquoise);
+    border-radius: 5px; 
+}
+
+#Bootstrap{
+    background-color: var(--w3s-gray);
+    border: 5px solid var(--w3s-gray);
+    border-radius: 5px; 
+}
+
+
+
+
+
+#All-Languages{
+    margin-bottom: 30px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    text-align: center;
+    background-color: var(--w3s-black);
+}
+
+#Left{
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    align-items: center;
+    width: 40%;
+}
+
+#Right{
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    align-items: center;;
+    width: 40%;
+}
+
+
+#L-Left{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 35%;
+}
+
+#L-Right{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    width: 35%;
+}
+
+#R-Left{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 35%;
+}
+
+#R-Right{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    width: 35%;
+}
+
+#All-Languages h3{
+    width: 70%;
+}
+
+.Red-Back{
+    background-color: var(--w3s-red-unhover);
+    border: 5px solid var(--w3s-red-unhover);
+    border-radius: 5px;
+    box-shadow: 0 2px 5px 0 rgba(0, 0, 0, 0.16), 0 2px 10px 0 rgba(0, 0, 0, 0.12);
+    padding-top: 24px;
+    padding-bottom: 24px;
+}
+
+.Red-Back:hover{
+    background-color: var(--w3s-red);
+    border: 5px solid var(--w3s-red);
+    border-radius: 5px;
+    box-shadow: 0 2px 5px 0 rgba(0, 0, 0, 0.16), 0 2px 10px 0 rgba(0, 0, 0, 0.12);
+
+}
+
+.Yellow-Back{
+    background-color: var(--w3s-yellow);
+    border: 5px solid var(--w3s-yellow);
+    border-radius: 5px;
+    box-shadow: 0 2px 5px 0 rgba(0, 0, 0, 0.16), 0 2px 10px 0 rgba(0, 0, 0, 0.12);
+    padding-top: 24px;
+    padding-bottom: 24px;
+}
+
+.Yellow-Back:hover{
+    background-color: var(--w3s-yellow-hover);
+    border: 5px solid var(--w3s-yellow-hover);
+    border-radius: 5px;
+    box-shadow: 0 2px 5px 0 rgba(0, 0, 0, 0.16), 0 2px 10px 0 rgba(0, 0, 0, 0.12);
+}
+
+.Pink-Back{
+    background-color: var(--w3s-light-pink);
+    border: 5px solid var(--w3s-light-pink);
+    border-radius: 5px;
+    box-shadow: 0 2px 5px 0 rgba(0, 0, 0, 0.16), 0 2px 10px 0 rgba(0, 0, 0, 0.12);
+    padding-top: 24px;
+    padding-bottom: 24px;
+}
+
+.Pink-Back:hover{
+    background-color: var(--w3s-gray);
+    border: 5px solid var(--w3s-gray);
+    border-radius: 5px;
+    box-shadow: 0 2px 5px 0 rgba(0, 0, 0, 0.16), 0 2px 10px 0 rgba(0, 0, 0, 0.12);
+
+}
+
+.Green-Back{
+    background-color: var(--w3s-light-green);
+    border: 5px solid var(--w3s-light-green);
+    border-radius: 5px;
+    box-shadow: 0 2px 5px 0 rgba(0, 0, 0, 0.16), 0 2px 10px 0 rgba(0, 0, 0, 0.12);
+    padding-top: 24px;
+    padding-bottom: 24px;
+}
+
+.Turquoise-Back{
+        background-color: var(--w3s-turquoise);
+    border: 5px solid var(--w3s-turquoise);
+    border-radius: 5px;
+    box-shadow: 0 2px 5px 0 rgba(0, 0, 0, 0.16), 0 2px 10px 0 rgba(0, 0, 0, 0.12);
+    padding-top: 24px;
+    padding-bottom: 24px;
+}
