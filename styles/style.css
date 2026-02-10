@@ -337,9 +337,15 @@ width: 40%;
     box-shadow: 0 2px 5px 0 rgba(0, 0, 0, 0.16), 0 2px 10px 0 rgba(0, 0, 0, 0.12);
     margin-top: 40px;
 }
+#Language-Links > div > div>p:hover{
+cursor: pointer;
+}
+
 #Language-Links > div > div>p{
     margin-bottom: 40px;
 }
+
+
 
 /*Languages*/
 
@@ -455,7 +461,7 @@ width: 40%;
     border: 5px solid var(--w3s-red);
     border-radius: 5px;
     box-shadow: 0 2px 5px 0 rgba(0, 0, 0, 0.16), 0 2px 10px 0 rgba(0, 0, 0, 0.12);
-
+    cursor: pointer;
 }
 
 .Yellow-Back{
@@ -472,6 +478,7 @@ width: 40%;
     border: 5px solid var(--w3s-yellow-hover);
     border-radius: 5px;
     box-shadow: 0 2px 5px 0 rgba(0, 0, 0, 0.16), 0 2px 10px 0 rgba(0, 0, 0, 0.12);
+    cursor: pointer;
 }
 
 .Pink-Back{
@@ -488,7 +495,7 @@ width: 40%;
     border: 5px solid var(--w3s-gray);
     border-radius: 5px;
     box-shadow: 0 2px 5px 0 rgba(0, 0, 0, 0.16), 0 2px 10px 0 rgba(0, 0, 0, 0.12);
-
+    cursor: pointer;
 }
 
 .Green-Back{
@@ -500,6 +507,10 @@ width: 40%;
     padding-bottom: 24px;
 }
 
+.Green-Back:hover{
+cursor: pointer;
+}
+
 .Turquoise-Back{
         background-color: var(--w3s-turquoise);
     border: 5px solid var(--w3s-turquoise);
@@ -507,4 +518,7 @@ width: 40%;
     box-shadow: 0 2px 5px 0 rgba(0, 0, 0, 0.16), 0 2px 10px 0 rgba(0, 0, 0, 0.12);
     padding-top: 24px;
     padding-bottom: 24px;
+}
+.Turquoise-Back:hover{
+    cursor: pointer;
 }
